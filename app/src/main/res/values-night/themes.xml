@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.GroceryDeliveryApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sage_green</item>
+        <item name="colorPrimaryDark">@color/status_bar_dark</item>
+        <item name="colorAccent">@color/accent_yellow</item>
+        <item name="android:windowBackground">@color/warm_cream</item>
+        <item name="android:statusBarColor">@color/status_bar_dark</item>
+        <item name="android:navigationBarColor">@color/warm_cream</item>
+        <!-- In dark mode, we do NOT want light navigation bar icons because background is dark -->
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>
